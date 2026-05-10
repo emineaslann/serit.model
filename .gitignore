@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+datasets/
+build/
+install/
+log/
+.vscode/
